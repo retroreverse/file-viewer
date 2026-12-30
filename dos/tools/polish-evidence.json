@@ -1,0 +1,314 @@
+{
+  "source": "src/CHRVIEW2.C",
+  "object": "obj/CHRVIEW2.OBJ",
+  "map": "obj/CHRVIEW2.MAP",
+  "binary": "out/CHRVIEW2.DLL",
+  "sha256": "a43701854bda0951ef3039fc5fd63e596d6caa281ce6dd26c18d762570e514fa",
+  "addresses": {
+    "init__chrviewmod": [
+      2,
+      0
+    ],
+    "chrlon": [
+      2,
+      417
+    ],
+    "chrstt": [
+      2,
+      465
+    ],
+    "chrhup": [
+      2,
+      1232
+    ],
+    "chrfin": [
+      2,
+      1302
+    ],
+    "keyhdl": [
+      2,
+      1346
+    ],
+    "showhelp": [
+      2,
+      2139
+    ],
+    "helpkey": [
+      2,
+      2329
+    ],
+    "download": [
+      2,
+      2476
+    ],
+    "tagfile": [
+      2,
+      2826
+    ],
+    "cntfiles": [
+      2,
+      3136
+    ],
+    "iniusers": [
+      2,
+      3248
+    ],
+    "resetusr": [
+      2,
+      3344
+    ],
+    "alcfiles": [
+      2,
+      3447
+    ],
+    "frefiles": [
+      2,
+      3492
+    ],
+    "lodfiles": [
+      2,
+      3529
+    ],
+    "showmenu": [
+      2,
+      3728
+    ],
+    "menuinp": [
+      2,
+      3906
+    ],
+    "sysopinp": [
+      2,
+      4176
+    ],
+    "sysopmenu": [
+      2,
+      4520
+    ],
+    "viewother": [
+      2,
+      4577
+    ],
+    "viewname": [
+      2,
+      5264
+    ],
+    "viewkey": [
+      2,
+      5804
+    ],
+    "viewnum": [
+      2,
+      5906
+    ],
+    "lstdone": [
+      2,
+      6623
+    ],
+    "moveview": [
+      2,
+      6668
+    ],
+    "clsview": [
+      2,
+      7025
+    ],
+    "savepos": [
+      2,
+      7150
+    ],
+    "nextline": [
+      2,
+      7226
+    ],
+    "prevline": [
+      2,
+      7304
+    ],
+    "pagedown": [
+      2,
+      7603
+    ],
+    "pageup": [
+      2,
+      7665
+    ],
+    "gohome": [
+      2,
+      7727
+    ],
+    "goend": [
+      2,
+      7783
+    ],
+    "drawbot": [
+      2,
+      7843
+    ],
+    "drawtop": [
+      2,
+      8591
+    ],
+    "drawscn": [
+      2,
+      9179
+    ],
+    "drawbar": [
+      2,
+      9882
+    ],
+    "srchtsk": [
+      2,
+      10112
+    ],
+    "addfile": [
+      2,
+      10762
+    ],
+    "filexist": [
+      2,
+      11144
+    ],
+    "savefile": [
+      2,
+      11214
+    ],
+    "rmvfile": [
+      2,
+      11388
+    ],
+    "delfile": [
+      2,
+      11682
+    ],
+    "gencode": [
+      2,
+      11819
+    ],
+    "gotorc": [
+      2,
+      12526
+    ],
+    "dblpct": [
+      2,
+      12564
+    ],
+    "tvfname": [
+      2,
+      12643
+    ],
+    "tvfillen": [
+      2,
+      12708
+    ],
+    "clrscn": [
+      2,
+      12788
+    ]
+  },
+  "layouts": [
+    {
+      "tag": "viewer",
+      "variable": "",
+      "fields": {
+        "fp": 0,
+        "fname": 4,
+        "dlpath": 104,
+        "curpos": 204,
+        "fillen": 208,
+        "nlines": 212,
+        "linlen": 213,
+        "srch": 215,
+        "escstt": 245,
+        "scnbrk": 247,
+        "addstt": 248,
+        "direct": 250,
+        "srching": 251,
+        "noinjo": 252
+      },
+      "size": 253
+    },
+    {
+      "tag": "filrec",
+      "variable": "",
+      "fields": {
+        "name": 0,
+        "desc": 40
+      },
+      "size": 120
+    }
+  ],
+  "renames": {},
+  "local_renames": {},
+  "original_token_sha256": "e0ac783e3925ab42173ddc78ea9f1933d8d2002ad45aac18baa7ab5ac8d6a0b4",
+  "polished_token_sha256": "e0ac783e3925ab42173ddc78ea9f1933d8d2002ad45aac18baa7ab5ac8d6a0b4",
+  "original_names": {
+    "init__chrviewmod": "init__chrviewmod",
+    "chrlon": "chrlon",
+    "chrstt": "chrstt",
+    "chrhup": "chrhup",
+    "chrfin": "chrfin",
+    "keyhdl": "keyhdl",
+    "showhelp": "showhelp",
+    "helpkey": "helpkey",
+    "download": "download",
+    "tagfile": "tagfile",
+    "cntfiles": "cntfiles",
+    "iniusers": "iniusers",
+    "resetusr": "resetusr",
+    "alcfiles": "alcfiles",
+    "frefiles": "frefiles",
+    "lodfiles": "lodfiles",
+    "showmenu": "showmenu",
+    "menuinp": "menuinp",
+    "sysopinp": "sysopinp",
+    "sysopmenu": "sysopmenu",
+    "viewother": "viewother",
+    "viewname": "viewname",
+    "viewkey": "viewkey",
+    "viewnum": "viewnum",
+    "lstdone": "lstdone",
+    "moveview": "moveview",
+    "clsview": "clsview",
+    "savepos": "savepos",
+    "nextline": "nextline",
+    "prevline": "prevline",
+    "pagedown": "pagedown",
+    "pageup": "pageup",
+    "gohome": "gohome",
+    "goend": "goend",
+    "drawbot": "drawbot",
+    "drawtop": "drawtop",
+    "drawscn": "drawscn",
+    "drawbar": "drawbar",
+    "srchtsk": "srchtsk",
+    "addfile": "addfile",
+    "filexist": "filexist",
+    "savefile": "savefile",
+    "rmvfile": "rmvfile",
+    "delfile": "delfile",
+    "gencode": "gencode",
+    "gotorc": "gotorc",
+    "dblpct": "dblpct",
+    "tvfname": "tvfname",
+    "tvfillen": "tvfillen",
+    "clrscn": "clrscn"
+  },
+  "field_count": 16,
+  "function_count": 50,
+  "banner_files": [
+    "src/CHRVMSG.H",
+    "src/CHRVIEW2.C"
+  ],
+  "renamed_baseline_token_sha256": "e0ac783e3925ab42173ddc78ea9f1933d8d2002ad45aac18baa7ab5ac8d6a0b4",
+  "header_token_sha256": {
+    "src/CHRVMSG.H": "ed8f1ecf50743bda5c2ad12c08cebd668bf55504fe76f943daa5a7b2d5ddb7c1"
+  },
+  "format": "NE",
+  "build_command": [
+    "python3",
+    "-I",
+    "tools/build.py"
+  ],
+  "reference": "ref/CHRVIEW2.DLL"
+}

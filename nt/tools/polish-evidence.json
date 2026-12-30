@@ -1,0 +1,75 @@
+{
+  "source": "src/DANTXT.C",
+  "object": "obj/DANTXT.OBJ",
+  "map": "out/DANTXT.MAP",
+  "binary": "out/DANTXT.DLL",
+  "sha256": "1a106208335642745e1bc68e97fedc2b890b515c85aa1bf640cc7c5cca1a3cba",
+  "addresses": {
+    "init__dantxt": [
+      1,
+      288
+    ],
+    "danread": [
+      1,
+      431
+    ],
+    "danwrite": [
+      1,
+      703
+    ],
+    "danxfer": [
+      1,
+      727
+    ],
+    "danabort": [
+      1,
+      736
+    ],
+    "filexist": [
+      1,
+      745
+    ],
+    "getpath": [
+      1,
+      781
+    ],
+    "chkactv": [
+      1,
+      867
+    ]
+  },
+  "layouts": [],
+  "renames": {},
+  "local_renames": {},
+  "original_token_sha256": "9ed8fdd99a0a0005cd32e29da91ceac17b6dd544d46bcadc98c48df23c5e43e8",
+  "polished_token_sha256": "9ed8fdd99a0a0005cd32e29da91ceac17b6dd544d46bcadc98c48df23c5e43e8",
+  "original_names": {
+    "init__dantxt": "init__dantxt",
+    "danread": "danread",
+    "danwrite": "danwrite",
+    "danxfer": "danxfer",
+    "danabort": "danabort",
+    "filexist": "filexist",
+    "getpath": "getpath",
+    "chkactv": "chkactv"
+  },
+  "field_count": 0,
+  "function_count": 8,
+  "banner_files": [
+    "src/DANTXTM.H",
+    "src/DANTXT.C"
+  ],
+  "renamed_baseline_token_sha256": "9ed8fdd99a0a0005cd32e29da91ceac17b6dd544d46bcadc98c48df23c5e43e8",
+  "header_token_sha256": {
+    "src/DANTXTM.H": "dc2ddf418ffa6cabc5f328d73fcf5df3088f231382bd040240798202705b69d2"
+  },
+  "format": "PE",
+  "build_command": [
+    "python3",
+    "-I",
+    "tools/build.py"
+  ],
+  "code_base": 4198400,
+  "witness_sha256": "5f933e3a65eb267f3d371de96dd12d018d4ad83f58e471bc124d6535b0f32826",
+  "reference": "ref/DANTXT.DLL"
+}

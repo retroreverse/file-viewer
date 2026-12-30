@@ -1,0 +1,12 @@
+{
+  "functions": 8,
+  "documented": 8,
+  "struct_fields": 0,
+  "placeholders": 0,
+  "gotos": 0,
+  "unannotated_gotos": 0,
+  "unauthorized_assembly": 0,
+  "raw_hex_runs": 0,
+  "cmp_exit": 0,
+  "sha256": "1a106208335642745e1bc68e97fedc2b890b515c85aa1bf640cc7c5cca1a3cba"
+}
