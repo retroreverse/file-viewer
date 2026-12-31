@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC, OBJ, OUT = ROOT / 'src', ROOT / 'obj', ROOT / 'out'
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 WG200 = DEDOS / 'research/wg200-patches'
 RUN286 = DEDOS / 'research/mbbs-62-td/toolchain/RUN286'
 MOUNTS = {

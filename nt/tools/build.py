@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC, OBJ, OUT = ROOT / 'src', ROOT / 'obj', ROOT / 'out'
 PREFIX = ROOT / 'wineprefix'
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 BC = DEDOS / 'research/nt-gsbl/toolchain/BC50'
 CC = BC / 'BIN/bcc32.exe'
 RTLINC = DEDOS / 'research/nt-gsbl/toolchain/BC5/INCLUDE'
