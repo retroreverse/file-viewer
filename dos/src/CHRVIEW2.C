@@ -175,7 +175,6 @@ int bpercycl;                      /* bytes to search per cycle            */
 /*
  * Initialize the terminal file viewer.
  * Open messages and the file catalog, allocate sessions and register callbacks.
- * Original address: 0002:0000.
  */
 void EXPORT
 init__chrviewmod(void)             /* module initialisation                */
@@ -218,7 +217,6 @@ init__chrviewmod(void)             /* module initialisation                */
 /*
  * Reset the viewer session when a user logs on.
  * Use the current channel and return control to the server.
- * Original address: 0002:01A1.
  */
 int
 chrlon(void)                       /* user logon                           */
@@ -230,7 +228,6 @@ chrlon(void)                       /* user logon                           */
 /*
  * Dispatch a line of terminal input.
  * Read the user substate and parsed input; return whether viewing continues.
- * Original address: 0002:01D1.
  */
 int
 chrstt(void)                       /* line of input from a user            */
@@ -328,7 +325,6 @@ chrstt(void)                       /* line of input from a user            */
 /*
  * Close the viewing file after a lost carrier.
  * Use the current channel session and leave the shipped cleanup order intact.
- * Original address: 0002:04D0.
  */
 void
 chrhup(void)                       /* a user hung up                       */
@@ -341,7 +337,6 @@ chrhup(void)                       /* a user hung up                       */
 /*
  * Close the viewer resources at server shutdown.
  * Release the message block and the file-catalog database.
- * Original address: 0002:0516.
  */
 void
 chrfin(void)                       /* system shutdown                      */
@@ -353,7 +348,6 @@ chrfin(void)                       /* system shutdown                      */
 /*
  * Interpret a viewing key and its escape-sequence state.
  * Temporarily select chan, dispatch c and restore the caller channel.
- * Original address: 0002:0542.
  */
 char
 keyhdl(                            /* a key was pressed while viewing      */
@@ -471,7 +465,6 @@ int c)                             /*   the key                            */
 /*
  * Display the viewer help screen.
  * Update the current session input handler and send the help messages.
- * Original address: 0002:085B.
  */
 void
 showhelp(void)                     /* show the help screen                 */
@@ -492,7 +485,6 @@ showhelp(void)                     /* show the help screen                 */
 /*
  * Return from the help screen after a keypress.
  * Use chan to restore the view; the key value itself is unused.
- * Original address: 0002:0919.
  */
 char
 helpkey(                           /* a key was pressed at the help screen */
@@ -516,7 +508,6 @@ int c)                             /*   (unused) the key                   */
 /*
  * Offer the current file for download.
  * Use the session file name and directory and invoke the server transfer API.
- * Original address: 0002:09AC.
  */
 void
 download(void)                     /* offer the current file for download  */
@@ -554,7 +545,6 @@ download(void)                     /* offer the current file for download  */
 /*
  * Process the download tagging callback.
  * Interpret the transfer status and restore the terminal viewer when finished.
- * Original address: 0002:0B0A.
  */
 int
 tagfile(                           /* tagspec handler, for the download    */
@@ -596,7 +586,6 @@ int tshcod)                        /*   function code                      */
 /*
  * Count the entries in the file catalog.
  * Walk CHRVIEW.DAT and return the number of records found.
- * Original address: 0002:0C40.
  */
 int
 cntfiles(void)                     /* count the records of CHRVIEW.DAT     */
@@ -617,7 +606,6 @@ cntfiles(void)                     /* count the records of CHRVIEW.DAT     */
 /*
  * Initialize the per-channel viewer table.
  * Reset every session using the shared empty-session template.
- * Original address: 0002:0CB0.
  */
 void
 iniusers(void)                     /* allocate and clear the user array    */
@@ -633,7 +621,6 @@ iniusers(void)                     /* allocate and clear the user array    */
 /*
  * Reset one viewer session.
  * Apply the supplied channel defaults and release its previous session state.
- * Original address: 0002:0D10.
  */
 void
 resetusr(                          /* clear one user's viewer              */
@@ -652,7 +639,6 @@ int first)                         /*   1=at start-up, no user is on       */
 /*
  * Allocate the in-memory file catalog.
  * Size the allocation from nfiles, retaining the original empty-catalog case.
- * Original address: 0002:0D77.
  */
 void
 alcfiles(void)                     /* allocate the file list               */
@@ -663,7 +649,6 @@ alcfiles(void)                     /* allocate the file list               */
 /*
  * Release the in-memory file catalog.
  * Free the module-owned files array before it is reloaded.
- * Original address: 0002:0DA4.
  */
 void
 frefiles(void)                     /* free the file list                   */
@@ -676,7 +661,6 @@ frefiles(void)                     /* free the file list                   */
 /*
  * Load the file catalog into memory.
  * Read each CHRVIEW.DAT record into the allocated files array.
- * Original address: 0002:0DC9.
  */
 void
 lodfiles(void)                     /* read CHRVIEW.DAT into the file list  */
@@ -696,7 +680,6 @@ lodfiles(void)                     /* read CHRVIEW.DAT into the file list  */
 /*
  * Display the available files.
  * Use the current message block and send the file menu and prompt.
- * Original address: 0002:0E90.
  */
 void
 showmenu(void)                     /* show the file menu                   */
@@ -725,7 +708,6 @@ showmenu(void)                     /* show the file menu                   */
 /*
  * Interpret input at the file menu.
  * Select a file or another menu and return the resulting module-control state.
- * Original address: 0002:0F42.
  */
 int
 menuinp(void)                      /* input at the file menu               */
@@ -754,7 +736,6 @@ menuinp(void)                      /* input at the file menu               */
 /*
  * Interpret input at the catalog administration menu.
  * Set the add, remove or arbitrary-file substate for the current user.
- * Original address: 0002:1050.
  */
 void
 sysopinp(void)                     /* input at the sysop menu              */
@@ -792,7 +773,6 @@ sysopinp(void)                     /* input at the sysop menu              */
 /*
  * Display the catalog administration menu.
  * Send the sysop prompt using the viewer message block.
- * Original address: 0002:11A8.
  */
 void
 sysopmenu(void)                    /* show the sysop menu                  */
@@ -806,7 +786,6 @@ sysopmenu(void)                    /* show the sysop menu                  */
 /*
  * Open an arbitrary file requested by the sysop.
  * Use parsed input and select either ANSI viewing or a plain listing.
- * Original address: 0002:11E1.
  */
 void
 viewother(void)                    /* view a file that is not on the list  */
@@ -869,7 +848,6 @@ viewother(void)                    /* view a file that is not on the list  */
 /*
  * Open a file selected by name.
  * Use name for the open; preserve the shipped bookkeeping and listing behavior.
- * Original address: 0002:1490.
  */
 void
 viewname(                          /* view a file, given its name          */
@@ -919,7 +897,6 @@ char *name)                        /*   file name                          */
 /*
  * Translate a cursor key into a viewing movement.
  * Dispatch key to the movement handler and retain its prompt behavior.
- * Original address: 0002:16AC.
  */
 void
 viewkey(                           /* act on a cursor key                  */
@@ -953,7 +930,6 @@ int key)                           /*   KEYUP, KEYDOWN, ...                */
 /*
  * Open a numbered catalog entry.
  * Use one-based num; return 1 on failure or plain listing, 2 for ANSI viewing.
- * Original address: 0002:1712.
  */
 int
 viewnum(                           /* view a file, given its menu number   */
@@ -1010,7 +986,6 @@ int num)                           /*   number, from 1                     */
 /*
  * Return from a plain terminal listing.
  * Restore the viewer module state and file-menu substate.
- * Original address: 0002:19DF.
  */
 void
 lstdone(void)                      /* a non-ANSI listing is done           */
@@ -1022,7 +997,6 @@ lstdone(void)                      /* a non-ANSI listing is done           */
 /*
  * Move the viewing window through the open file.
  * Interpret move, adjust the top-line position and redraw the affected text.
- * Original address: 0002:1A0C.
  */
 void
 moveview(                          /* move through the file                */
@@ -1072,7 +1046,6 @@ int move)                          /*   MVUP, MVDOWN, ...                  */
 /*
  * Close the file in the current viewer session.
  * Clear its stored name and search text in the original order.
- * Original address: 0002:1B71.
  */
 void
 clsview(void)                      /* close the current file               */
@@ -1085,7 +1058,6 @@ clsview(void)                      /* close the current file               */
 /*
  * Remember the current file position as the top line.
  * Update the current session from ftell on its open stream.
- * Original address: 0002:1BEE.
  */
 void
 savepos(void)                      /* make this file position the top line */
@@ -1096,7 +1068,6 @@ savepos(void)                      /* make this file position the top line */
 /*
  * Advance the viewing window by one line.
  * Read with the session line limit and save the resulting top-line position.
- * Original address: 0002:1C3A.
  */
 void
 nextline(void)                     /* move the top line down by one        */
@@ -1110,7 +1081,6 @@ nextline(void)                     /* move the top line down by one        */
 /*
  * Move the viewing window back by one line.
  * Scan from the bounded backup position and save the preceding line offset.
- * Original address: 0002:1C88.
  */
 void
 prevline(void)                     /* move the top line up by one          */
@@ -1135,7 +1105,6 @@ prevline(void)                     /* move the top line up by one          */
 /*
  * Advance the viewing window by one screen.
  * Repeat nextline for the current session page height.
- * Original address: 0002:1DB3.
  */
 void
 pagedown(void)                     /* move the top line down by a screen   */
@@ -1150,7 +1119,6 @@ pagedown(void)                     /* move the top line down by a screen   */
 /*
  * Move the viewing window back by one screen.
  * Repeat prevline for the current session page height.
- * Original address: 0002:1DF1.
  */
 void
 pageup(void)                       /* move the top line up by a screen     */
@@ -1165,7 +1133,6 @@ pageup(void)                       /* move the top line up by a screen     */
 /*
  * Move the viewing window to the start of the file.
  * Seek to byte zero and save the new top-line position.
- * Original address: 0002:1E2F.
  */
 void
 gohome(void)                       /* move to the start of the file        */
@@ -1177,7 +1144,6 @@ gohome(void)                       /* move to the start of the file        */
 /*
  * Move the viewing window to the last line.
  * Seek to end, save the position and step back to the preceding line.
- * Original address: 0002:1E67.
  */
 void
 goend(void)                        /* move to the last line of the file    */
@@ -1190,7 +1156,6 @@ goend(void)                        /* move to the last line of the file    */
 /*
  * Scroll upward and draw the new bottom line.
  * Send ANSI text and restore the file stream to the saved top-line position.
- * Original address: 0002:1EA3.
  */
 void
 drawbot(void)                      /* scroll up, draw the bottom line      */
@@ -1247,7 +1212,6 @@ drawbot(void)                      /* scroll up, draw the bottom line      */
 /*
  * Scroll downward and draw the new top line.
  * Send ANSI text and preserve the saved top-line file position.
- * Original address: 0002:218F.
  */
 void
 drawtop(void)                      /* scroll down, draw the top line       */
@@ -1290,7 +1254,6 @@ drawtop(void)                      /* scroll down, draw the top line       */
 /*
  * Redraw the full viewer text area.
  * Apply search highlighting, send the prompt and restore the stream position.
- * Original address: 0002:23DB.
  */
 void
 drawscn(void)                      /* draw a whole screen of text          */
@@ -1350,7 +1313,6 @@ drawscn(void)                      /* draw a whole screen of text          */
 /*
  * Draw the viewer option bar.
  * Use the configured bar placement and restore the text scrolling region.
- * Original address: 0002:269A.
  */
 void
 drawbar(void)                      /* draw the option bar                  */
@@ -1375,7 +1337,6 @@ drawbar(void)                      /* draw the option bar                  */
 /*
  * Search active viewer sessions during a background cycle.
  * Honor the per-cycle byte budget; restore the view when a search completes.
- * Original address: 0002:2780.
  */
 void
 srchtsk(                           /* background task: search files        */
@@ -1435,7 +1396,6 @@ int taskid)                        /*   (unused) task number               */
 /*
  * Handle the filename and description steps for a new catalog entry.
  * Read current parsed input and update the shared record buffer.
- * Original address: 0002:2A0A.
  */
 void
 addfile(void)                      /* sysop: add a file to the list        */
@@ -1492,7 +1452,6 @@ addfile(void)                      /* sysop: add a file to the list        */
 /*
  * Check whether the supplied file can be found.
  * Return success without retaining an open stream or directory search.
- * Original address: 0002:2B88.
  */
 int
 filexist(                          /* does this file exist?                */
@@ -1511,7 +1470,6 @@ char *name)                        /*   file name                          */
 /*
  * Insert or update the prepared catalog record.
  * Write CHRVIEW.DAT, acknowledge the change and reload the memory catalog.
- * Original address: 0002:2BCE.
  */
 void
 savefile(void)                     /* write the new file to CHRVIEW.DAT    */
@@ -1536,7 +1494,6 @@ savefile(void)                     /* write the new file to CHRVIEW.DAT    */
 /*
  * Select a catalog entry for removal.
  * Read the current menu input, remove a valid choice and restore the sysop menu.
- * Original address: 0002:2C7C.
  */
 void
 rmvfile(void)                      /* sysop: remove a file from the list   */
@@ -1570,7 +1527,6 @@ rmvfile(void)                      /* sysop: remove a file from the list   */
 /*
  * Remove a named entry from the catalog.
  * Delete the matching database record and reload the memory catalog.
- * Original address: 0002:2DA2.
  */
 void
 delfile(                           /* delete a file from CHRVIEW.DAT       */
@@ -1593,7 +1549,6 @@ char *name)                        /*   file name                          */
 /*
  * Retain the shipped internal support routine.
  * Keep its inputs, state updates and call order unchanged.
- * Original address: 0002:2E2B.
  */
 void
 gencode(void)                      /* work out regcode from the system's   */
@@ -1620,7 +1575,6 @@ gencode(void)                      /* work out regcode from the system's   */
 /*
  * Position the terminal cursor.
  * Convert zero-based col and row into the ANSI cursor-position sequence.
- * Original address: 0002:30EE.
  */
 void
 gotorc(                            /* move the cursor                      */
@@ -1633,7 +1587,6 @@ int row)                           /*   row, from 0                        */
 /*
  * Escape percent signs before passing a line to prf.
  * Read line and preserve the shipped local-buffer return behavior.
- * Original address: 0002:3114.
  */
 char *
 dblpct(                            /* double a leading % sign, for prf()   */
@@ -1660,7 +1613,6 @@ char *line)                        /*   text                               */
 /*
  * Return the current viewing filename text variable.
  * Use the current session; return the original empty literal when no file is open.
- * Original address: 0002:3163.
  */
 char *
 tvfname(void)                      /* text variable FVFILNAM: file name    */
@@ -1674,7 +1626,6 @@ tvfname(void)                      /* text variable FVFILNAM: file name    */
 /*
  * Return the current file-length text variable.
  * Format the session file length or return the original empty literal.
- * Original address: 0002:31A4.
  */
 char *
 tvfillen(void)                     /* text variable FVFILLEN: file length  */
@@ -1688,7 +1639,6 @@ tvfillen(void)                     /* text variable FVFILLEN: file length  */
 /*
  * Clear the terminal viewing area.
  * Send the ANSI clear and preserve the original output-control calls.
- * Original address: 0002:31F4.
  */
 void
 clrscn(void)                       /* clear the screen                     */

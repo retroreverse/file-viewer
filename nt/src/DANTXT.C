@@ -47,7 +47,6 @@ HMCVFILE danmb;                    /* message file block                   */
 /*
  * Initialize the client text-file viewer.
  * Read the root-directory option, open messages and register the DANTXT agent.
- * Original address: 0x00401120.
  */
 VOID EXPORT
 init__dantxt(VOID)                 /* module initialisation                */
@@ -67,7 +66,6 @@ init__dantxt(VOID)                 /* module initialisation                */
 /*
  * Answer a client read request.
  * Interpret the requested packet and return a matching file or reject the request.
- * Original address: 0x004011AF.
  */
 static VOID
 danread(                           /* read request from the client         */
@@ -109,7 +107,6 @@ struct saunam *dpknam)             /*   dynapak name asked for             */
 /*
  * Refuse a client write request.
  * Keep the shipped access-check call before rejecting the supplied request.
- * Original address: 0x004012BF.
  */
 static VOID
 danwrite(                          /* write request: always refused        */
@@ -127,7 +124,6 @@ VOID *value)                       /*   (unused) value                     */
 /*
  * Handle a completed client transfer.
  * Preserve the shipped no-op completion callback and its request-state query.
- * Original address: 0x004012D7.
  */
 static VOID
 danxfer(VOID)                      /* a file transfer is done              */
@@ -141,7 +137,6 @@ danxfer(VOID)                      /* a file transfer is done              */
 /*
  * Handle an aborted client request.
  * Preserve the shipped no-op abort callback and its request-state query.
- * Original address: 0x004012E0.
  */
 static VOID
 danabort(VOID)                     /* a request was aborted                */
@@ -155,7 +150,6 @@ danabort(VOID)                     /* a request was aborted                */
 /*
  * Check whether the supplied file can be found.
  * Return success without retaining an open stream or directory search.
- * Original address: 0x004012E9.
  */
 static INT
 filexist(                          /* does this file exist?                */
@@ -169,7 +163,6 @@ CHAR *path)                        /*   path to look for                   */
 /*
  * Resolve a client filename below the configured root.
  * Use name to form the path; fill repbuf and return true when the file exists.
- * Original address: 0x0040130D.
  */
 static INT
 getpath(                           /* put path of a file in reply buffer   */
@@ -185,7 +178,6 @@ CHAR *name)                        /*   name, relative to root directory   */
 /*
  * Retain the shipped internal support routine.
  * Keep its inputs, state updates and call order unchanged.
- * Original address: 0x00401363.
  */
 static INT
 chkactv(VOID)                      /* check the activation code            */
